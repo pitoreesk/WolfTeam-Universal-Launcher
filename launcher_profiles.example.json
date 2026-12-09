@@ -1,0 +1,44 @@
+{
+  "SelectedProfileIndex": 0,
+  "Profiles": [
+    {
+      "Name": "WolfTeam 2016 TR (Varsayilan)",
+      "Era": 2,
+      "Method": 0,
+      "GameDirectory": "C:\\Program Files (x86)\\Joygame\\WolfTeamTS",
+      "ServerHost": "127.0.0.1",
+      "BrokerPort": 40706,
+      "HttpPatchPort": 8080,
+      "WebPortalUrl": "http://127.0.0.1:8095",
+      "EnableAvitalBypass": false,
+      "Enable2012BrokerRelay": false,
+      "LastUsername": ""
+    },
+    {
+      "Name": "WolfTeam 2013 TR",
+      "Era": 1,
+      "Method": 0,
+      "GameDirectory": "C:\\Program Files (x86)\\Joygame\\WolfTeamTS",
+      "ServerHost": "127.0.0.1",
+      "BrokerPort": 40706,
+      "HttpPatchPort": 8080,
+      "WebPortalUrl": "",
+      "EnableAvitalBypass": true,
+      "Enable2012BrokerRelay": false,
+      "LastUsername": ""
+    },
+    {
+      "Name": "WolfTeam Eylul 2012 TR",
+      "Era": 0,
+      "Method": 0,
+      "GameDirectory": "C:\\Program Files (x86)\\Joygame\\WolfTeamTS",
+      "ServerHost": "127.0.0.1",
+      "BrokerPort": 40706,
+      "HttpPatchPort": 8080,
+      "WebPortalUrl": "",
+      "EnableAvitalBypass": true,
+      "Enable2012BrokerRelay": true,
+      "LastUsername": ""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Build outputs
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Local user server profiles & logs
+launcher_profiles.json
+*.log
+
+# IDE & OS files
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
